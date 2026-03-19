@@ -1,0 +1,5 @@
+{
+  "name": "SoloChef Assistant",
+  "description": "A personal cooking companion that breaks down recipes into manageable tasks, manages shopping lists, and provides solo-friendly cooking tips using AI.",
+  "requestFramePermissions": []
+}
